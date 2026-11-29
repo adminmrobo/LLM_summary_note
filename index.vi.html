@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="vi"><head>
-<meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "index.html", "en": "index.en.html", "zh": "index.zh.html", "ja": "index.ja.html", "uz": "index.uz.html", "ru": "index.ru.html", "vi": "index.vi.html"}, "cur": "vi", "auto": true, "key": "llm_summary_note_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+<meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "index.html", "en": "index.en.html", "zh": "index.zh.html", "ja": "index.ja.html", "uz": "index.uz.html", "ru": "index.ru.html", "vi": "index.vi.html"}, "cur": "ko", "auto": true, "key": "llm_summary_note_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
 function U(l){return C.urls[l]}
 function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
 function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
@@ -688,6 +688,7 @@ select{font:inherit;font-size:14px;padding:3px 6px;border:1px solid var(--rule);
 .stage2 .s2txt b{word-break:keep-all}
 </style>
 <script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script>
+<link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html">
 <link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans",system-ui,sans-serif}</style>
 <style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
 <body>
@@ -984,10 +985,10 @@ select{font:inherit;font-size:14px;padding:3px 6px;border:1px solid var(--rule);
       <li>Nếu làm sạch đầy đủ trong đánh giá tiếng Anh, “wow(+1)” và “not fast(−1)” triệt tiêu nhau thành <b>trung tính</b>. Tắt “Xóa ký hiệu” thì mặt “:(” sống lại và đoán đúng <b>tiêu cực</b>.</li>
       <li>Khi bật “Xóa cả phủ định ở từ dừng”, tiếng Anh thành <b>tích cực +2</b>, tiếng Hàn thành <b>tích cực +1</b>. Nghĩa đảo ngược hẳn.</li>
       <li>Viết thường thì "WOW", "NOT" không khớp với danh sách nên bị bỏ, và chỉ còn "fast", khiến nó thành <b>tích cực +1</b>. Mỗi bước làm sạch đều đổi kết quả.</li>
-      <li>어간 추출은 "deliveri", "빨"처럼 없는 낱말을 만들고, 표제어 추출은 "be", "빠르다"처럼 사전 모양을 돌려줍니다.</li>
+      <li>Cắt gốc từ tạo ra những từ không tồn tại như "deliveri", còn lemmatization trả về dạng từ điển như "be", "good".</li>
     </ol>
     <p class="say-inline"><b>Nhận xét của tiến sĩ:</b> Quy tắc làm sạch được chọn theo bài toán, không phải càng nhiều càng tốt. Nếu việc là phân tích cảm xúc thì giữ lại từ phủ định và emoji.</p>
-    <p class="lim"><b>이 단계의 한계:</b> 다듬은 글을 어디서 자를지는 아직 띄어쓰기에 맡겼습니다. 한국어는 "배송비가"처럼 낱말에 조사가 붙어 띄어쓰기만으로는 부족합니다. 다음 단계의 문제입니다.</p>
+    <p class="lim"><b>Giới hạn của bước này:</b> Việc cắt câu đã sạch vẫn dựa vào khoảng trắng. Tiếng Hàn gắn trợ từ vào từ nên khoảng trắng là chưa đủ. Đó là vấn đề của bước sau.</p>
   </div>
 <details class="codef"><summary>Xem mã Python trong giáo án (không biết cũng được)</summary>
 <pre>t = text.lower()                         # viết thường
@@ -1016,7 +1017,7 @@ tokens = t.split()                        # cắt theo khoảng trắng
     <ol>
       <li><b>Vấn đề:</b> Mô hình chỉ biết các mảnh trong từ điển cố định. Cắt theo từ thì từ điển phình to mãi và từ mới thành "không biết".</li>
       <li><b>Theo ký tự:</b> Từ điển nhỏ nhưng mảnh quá vụn nên khó chứa nghĩa, và một câu dài ra rất nhiều.</li>
-      <li><b>해법 — 서브워드:</b> 자주 붙어 나오는 조각을 합쳐 "배송 | 료", "불 | 친절 | 해요"처럼 자릅니다. 새 낱말도 아는 조각으로 나눌 수 있고, 사전 크기는 정해 둔 만큼만 커집니다. BERT와 GPT 계열이 모두 이 방식을 씁니다. <span class="star">시험에 나온다</span></li>
+      <li><b>Giải pháp — subword:</b> Gộp các mảnh hay đi cùng nhau, cắt thành "giao | hàng | phí" hay "không | thân | thiện". Từ mới vẫn được tách thành các mảnh đã biết, và kích thước từ điển chỉ tăng đến mức đã đặt trước. BERT và họ GPT đều dùng cách này. <span class="star">Có trong bài kiểm tra.</span></li>
     </ol>
     <p class="easy">Nói dễ hiểu: một mô hình Lego lạ vẫn là tổ hợp các khối quen nếu bạn chia theo khối.</p>
   </div>
@@ -1074,7 +1075,7 @@ print(len(words), "tokens")</pre>
     <div><h2>Đếm từ để tạo dòng số</h2>
     <p class="sub"><span class="lvtag g">Cách: Bag of Words (BoW) · n-gram</span><span class="lvtag">Đời thường: Hóa đơn giỏ hàng</span></p></div>
   </div>
-<div class="say" data-who="doc"><img data-who="doc" data-mood="e09" alt="" aria-hidden="true"><div><b class="name">Tiến sĩ</b><p>"Chất lượng tốt giá không đắt" và "Chất lượng không tốt giá đắt". Nếu chỉ đếm từ, hai đánh giá này là cùng một đánh giá hay là hai đánh giá khác nhau?</p></div></div>
+<div class="say" data-who="doc"><img data-who="doc" data-mood="e09" alt="" aria-hidden="true"><div><b class="name">Tiến sĩ</b><p>"Chất lượng tốt giá không đắt" và "Chất lượng không tốt giá đắt". Nếu chỉ đếm từ, hai đánh giá này có phải cùng một đánh giá không?</p></div></div>
   <div class="why solo"><h4>Vì sao bắt đầu bằng việc đếm</h4>
     <ol>
       <li><b>Vấn đề:</b> Mô hình chỉ nhận số. Phải biến mỗi văn bản thành một dòng số.</li>
@@ -1107,7 +1108,7 @@ print(len(words), "tokens")</pre>
       <li>Đếm 3 đánh giá cho 8 cột và 24 giá trị, trong đó 12 giá trị là 0. Khi số từ lên hàng vạn thì gần như mọi ô đều là 0.</li>
     </ol>
     <p class="say-inline"><b>Nhận xét của tiến sĩ:</b> "Độ tương đồng 1.00" của AbaBot tính đúng nhưng suy luận sai. Trước hết phải hỏi xem con số đã bỏ sót gì.</p>
-    <p class="lim"><b>이 단계의 한계:</b> 모든 낱말을 똑같이 1씩 셉니다. 어디에나 나오는 "배송"과 한 글에만 나오는 "가격"의 무게가 같습니다. 다음 단계가 이 문제를 고칩니다.</p>
+    <p class="lim"><b>Giới hạn của bước này:</b> mọi từ đều được đếm như nhau là 1. "Giao hàng" xuất hiện ở đâu cũng có, còn "giá cả" chỉ có trong một bài, nhưng trọng số lại bằng nhau. Bước sau sẽ sửa điều này.</p>
   </div>
 <details class="codef"><summary>Xem mã Python trong giáo án (không biết cũng được)</summary>
 <pre>cv = CountVectorizer()                       # công cụ đếm từ
@@ -1128,7 +1129,7 @@ cv2 = CountVectorizer(ngram_range=(2, 2))    # đếm theo cặp hai từ</pre>
     <div><h2>Bớt từ phổ biến, giữ từ hiếm</h2>
     <p class="sub"><span class="lvtag g">Cách: TF-IDF</span><span class="lvtag">Đời thường: Người ta nhớ lời nói riêng của một người hơn là lời ai cũng nói</span></p></div>
   </div>
-<div class="say" data-who="doc"><img data-who="doc" data-mood="e09" alt="" aria-hidden="true"><div><b class="name">Tiến sĩ</b><p>모든 문의에 "안녕하세요"가 들어 있다면, 그 말은 문의를 가르는 데 도움이 될까요?</p></div></div>
+<div class="say" data-who="doc"><img data-who="doc" data-mood="e09" alt="" aria-hidden="true"><div><b class="name">Tiến sĩ</b><p>Nếu câu "Xin chào" có trong mọi yêu cầu hỗ trợ, thì từ đó có giúp phân biệt các yêu cầu không?</p></div></div>
   <div class="duo">
     <div class="why"><h4>Vì sao dùng cách này</h4>
       <ol>
@@ -1148,30 +1149,30 @@ cv2 = CountVectorizer(ngram_range=(2, 2))    # đếm theo cặp hai từ</pre>
         <tr><td>df</td><td>Số văn bản có chứa từ đó</td></tr>
         <tr><td>ln</td><td>"logarit tự nhiên". Đổi tỉ lệ lớn thành con số êm dịu hơn</td></tr>
         <tr><td>+1 để</td><td>Bù để tránh chia cho 0 và trọng số 0 (mặc định của scikit-learn)</td></tr></table></div>
-      <div class="try"><b>숫자로 한 번 해 보기:</b> 글이 3편(n = 3)입니다. "가격"은 1편에만 있어 idf = ln(4 ÷ 2) + 1 ≈ 1.693. "배송"은 2편에 있어 idf = ln(4 ÷ 3) + 1 ≈ 1.288. 첫 글 "빠른 배송 좋은 가격"의 네 무게는 1.288, 1.288, 1.288, 1.693입니다. 길이를 1로 맞추려고 √(3 × 1.288² + 1.693²) ≈ 2.80으로 나누면 0.46, 0.46, 0.46, <b>0.60</b>이 됩니다.</div>
+      <div class="try"><b>Thử bằng số:</b> có 3 bài (n = 3). "Giá cả" chỉ có ở 1 bài nên idf = ln(4 ÷ 2) + 1 ≈ 1.693. "Giao hàng" có ở 2 bài nên idf = ln(4 ÷ 3) + 1 ≈ 1.288. Bốn trọng số của bài đầu "giao hàng nhanh giá tốt" là 1.288, 1.288, 1.288, 1.693. Để độ dài bằng 1, chia cho √(3 × 1.288² + 1.693²) ≈ 2.80, ta được 0.46, 0.46, 0.46, <b>0.60</b>.</div>
 <div class="ask"><img data-who="asst" data-mood="e01" alt="" aria-hidden="true"><p>Không dùng logarit thì từ hiếm sẽ quá lớn. Con số 0.6 và 0.46 trong giáo án đúng như vậy!</p></div>
     </div>
   </div>
 <div class="talk" aria-label="Trò chuyện trước thí nghiệm">
-  <div class="line"><img data-who="moa" data-mood="e01" alt="" aria-hidden="true"><b style="color:var(--c-moa)">Moa</b><p>"가격"이 첫 글에서 제일 무겁네요. 그 글에만 있어서요?</p></div>
-  <div class="line"><img data-who="robo" data-mood="e16" alt="" aria-hidden="true"><b style="color:var(--c-robo)">AbaBot</b><p>내가 셌어! "배송"은 3편 중 2편, "가격"은 1편!</p></div>
-  <div class="line"><img data-who="fly" data-mood="e08" alt="" aria-hidden="true"><b style="color:var(--c-fly)">Ruồi giấm</b><p>"모든 글에 '배송' 넣기"를 눌러 봐. 무게가 어디까지 내려가나.</p></div>
+  <div class="line"><img data-who="moa" data-mood="e01" alt="" aria-hidden="true"><b style="color:var(--c-moa)">Moa</b><p>"Giá cả" nặng nhất trong bài đầu nhỉ. Vì nó chỉ có trong bài đó à?</p></div>
+  <div class="line"><img data-who="robo" data-mood="e16" alt="" aria-hidden="true"><b style="color:var(--c-robo)">AbaBot</b><p>Tôi đếm rồi! "Giao hàng" có ở 2 trong 3 bài, "giá cả" chỉ ở 1!</p></div>
+  <div class="line"><img data-who="fly" data-mood="e08" alt="" aria-hidden="true"><b style="color:var(--c-fly)">Ruồi giấm</b><p>Bấm "thêm 'giao hàng' vào mọi bài" xem trọng số giảm xuống đâu.</p></div>
 </div>
 <section class="panel" id="p6">
   <h3>Trình diễn — Cân trọng lượng từng từ</h3>
   <div class="ctrl"><div class="group" role="group" aria-label="Chọn văn bản"><span class="glabel">Văn bản</span><button class="bt" data-p6="0" aria-pressed="true">Văn bản 1</button><button class="bt" data-p6="1" aria-pressed="false">Văn bản 2</button><button class="bt" data-p6="2" aria-pressed="false">Văn bản 3</button></div>
-    <div class="group"><button class="bt" id="b6all" aria-pressed="false">모든 글에 '배송' 넣기</button><button class="bt" id="b6norm" aria-pressed="true">Chuẩn hóa độ dài về 1</button></div></div>
+    <div class="group"><button class="bt" id="b6all" aria-pressed="false">Thêm 'giao hàng' vào mọi bài</button><button class="bt" id="b6norm" aria-pressed="true">Chuẩn hóa độ dài về 1</button></div></div>
   <div class="cwrap pad"><span class="stampd">Ba văn bản mẫu</span><div class="docs3" id="g6docs"></div><div class="tw" id="g6"></div></div>
   <section class="kpis" id="k6" aria-live="polite"></section>
   <div class="insight" id="ins6" aria-live="polite"></div>
 </section>
   <div class="explain"><h4>Giải thích — điều thấy ở bước này</h4>
     <ol>
-      <li>글 1에서 "가격"은 0.60, 나머지 셋은 0.46입니다. 교안의 영어 예제와 같은 구조라 숫자도 같습니다.</li>
-      <li>"배송"을 모든 글에 넣으면 idf가 ln(4 ÷ 4) + 1 = 1로 가장 낮아집니다. 어디에나 있는 말은 가장 가볍습니다.</li>
+      <li>Trong bài 1, "giá cả" là 0.60, ba từ còn lại là 0.46. Cấu trúc giống hệt ví dụ tiếng Anh trong giáo trình nên số cũng giống.</li>
+      <li>Nếu "giao hàng" có trong mọi bài thì idf = ln(4 ÷ 4) + 1 = 1, thấp nhất. Từ xuất hiện ở đâu cũng là từ nhẹ nhất.</li>
       <li>Tắt chuẩn hóa độ dài thì văn bản dài có số lớn hơn. Bật lên thì so sánh được bất kể độ dài.</li>
     </ol>
-    <p class="say-inline"><b>박사의 해석:</b> 검색창에 "환불 지연"을 치면, 문서마다 이 무게의 합이 큰 순서로 위에 뜹니다. 검색 엔진이 오래 써 온 바로 그 방식입니다.</p>
+    <p class="say-inline"><b>Giải thích của tiến sĩ:</b> gõ "hoàn tiền chậm" vào ô tìm kiếm, mỗi tài liệu được xếp theo tổng trọng số này từ cao xuống thấp. Đó chính là cách các công cụ tìm kiếm đã dùng từ lâu.</p>
     <p class="lim"><b>이 단계의 한계:</b> "환불"과 "돈 돌려받기"는 뜻이 같아도 글자가 달라 서로 아무 관계가 없습니다. 뜻을 담는 숫자가 필요합니다.</p>
   </div>
 <details class="codef"><summary>Xem mã Python trong giáo án (không biết cũng được)</summary>
@@ -1307,7 +1308,7 @@ print(round(cos(v["good"], v["great"]), 3), round(cos(v["good"], v["bad"]), 3))
     <ol>
       <li>"Giao hàng nhanh, hài lòng" đạt 96%, "Giao chậm, tệ nhất" 5%, nên phân biệt tốt.</li>
       <li>"안 좋아요"는 학습 모델이 <b>95% 긍정</b>이라고 답합니다. "안"을 배운 적이 없어 버리고 "좋아요"만 봤기 때문입니다. 반대로 단순한 낱말 목록 방식은 "안" 뒤를 뒤집는 규칙이 있어 부정으로 맞힙니다.</li>
-      <li>"배송 빨라요 만족해요"는 47%로 애매합니다. 배운 말은 "빠른·만족"이고 "빨라요·만족해요"는 처음 보는 낱말이기 때문입니다. 한국어의 활용형 문제이고, 4단계의 서브워드가 해법입니다.</li>
+      <li>"Giao hàng nhanh, rất hài lòng" chỉ được 47%, mơ hồ. Vì mô hình đã học "nhanh·hài lòng", còn "nhanh chóng·hài lòng" là từ chưa từng thấy. Đây là vấn đề biến cách của tiếng Hàn, và subword ở bước 4 là lời giải.</li>
     </ol>
     <p class="say-inline"><b>Nhận xét của tiến sĩ:</b> "Độ chính xác 100%" là con số đo trên chính các đánh giá đã học. Khi nhận phán đoán của AI, hãy hỏi hai điều: ① đo bằng cái gì ② có đúng với phủ định và từ chưa thấy hay không.</p>
     <p class="lim"><b>Giới hạn của bước này:</b> 16 đánh giá chỉ là minh họa. Mô hình thật cần hàng trăm đánh giá đã gắn nhãn trở lên và một tập đánh giá kiểm tra tách riêng.</p>
